@@ -1,7 +1,8 @@
 👋 Hi, I’m Franco! <br>
 🌍 From Costa Rica <br>
-🎓 Master in Data Science at Illinois Institute of Technology <br>
-💼 Product Manager at Microsoft
+🎓 Master’s in Data Science, Illinois Institute of Technology — Class of 2026 <br>
+💼 Product Manager at Microsoft <br>
+🔭 Currently working on **WorkIQ Dev Tools (WIQD)** at Microsoft.
 <!--📊 Exploring the intersection of data and technology, passionate about building scalable solutions <br>-->
 <!--💻 Tech Stack: Python, R, MySQL, SQL, .NET(C#) <br>-->
 <!--🌱 Currently learning: Advanced database design, web development, and data analysis <br> -->
